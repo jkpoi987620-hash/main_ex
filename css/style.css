@@ -1,0 +1,157 @@
+*{margin: 0; padding: 0; box-sizing: border-box;}
+ul,li{list-style: none;}
+a{text-decoration: none;}
+body{
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #191919;
+  color: #fff;
+}
+
+header{
+  width: 1200px;
+  margin: auto;
+  padding: 0 10px;
+}
+header .top{
+  width: 100%;
+  height: 100px;
+  border-bottom: 1px solid #ccc;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header .sns{
+  display: flex;
+  gap: 10px;
+}
+
+header .sns a{
+  color: #fff;
+  font-size: 20px;
+}
+.logo a{
+  font-size: 42px;
+  color: #fff;
+  font-weight: 800;
+}
+header .search{
+  font-size: 16px;
+  font-weight: bold;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+.search a{
+  color: #fff;
+  font-size: 18px;
+}
+header nav{
+  margin-top: 30px;
+  margin-bottom: 70px;
+}
+.gnb{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+}
+.gnb a{
+  color: #fff;
+}
+.gnb a i{
+  padding-left: 5px;
+  transform: translateY(2px);
+}
+
+.content{
+  width: 1200px;
+  margin: auto;
+  padding: 0 10px;
+  display: flex;
+  gap: 20px;
+}
+.box1{
+  width: 780px;
+  height: 580px;
+  background: url(../images/img1.png) center/cover;
+  position: relative;
+}
+.box1>.txt{
+  position: absolute;
+  width: 100%;
+  bottom: 0;
+  left: 0;
+  background-color: rgba(0,0,0,0.5);
+  padding: 40px 50px;
+}
+.content .txt{
+  position: absolute;
+  width: 100%;
+  bottom: 0;
+  left: 0;
+  background-color: rgba(0,0,0,0.5);
+}
+.content .txt h2{
+  font-family: "Times New Roman";
+}
+.box1 .txt{
+  padding: 40px 50px;
+}
+.box1 .txt h3{
+  display: inline-block;
+  padding: 6px 20px;
+  font-size: 16px;
+  background-color: #03aeec;
+}
+.box1 .txt h2{
+  font-size: 42px;
+  margin: 20px 0;
+}
+.box1 .txt .user{
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  font-size: 18px;
+}
+.box1 .txt .user>div{
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background-color: gray;
+  text-align: center;
+  line-height: 50px;
+  font-size: 25px;
+}
+.content .box2{
+  width: 380px;
+}
+.box2 .item{
+  width: 100%;
+  height: 280px;
+  position: relative;
+}
+.box2 .item:nth-child(1){
+  background: url(../images/img2.png) center/cover;
+  margin-bottom: 20px;
+}
+.box2 .item:nth-child(2){
+  background: url(../images/img3.png) center/cover;
+}
+
+.box2 .item .txt{
+  padding: 20px;
+}
+.box2 .item .txt h3{
+  display: inline-block;
+  padding: 4px 20px;
+  font-size: 12px;
+  background-color: #679b1d;
+}
+.box2 .item .txt h2{
+  font-size: 22px;
+  margin: 16px 0;
+}
+.box2 .item .txt p{
+  font-size: 14px;
+}
